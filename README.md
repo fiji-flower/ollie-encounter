@@ -29,3 +29,7 @@ The interactive scene on the page:
 - Concentration
 - Amusement
 - Recognition
+
+## Philosophy reader
+
+The page has a translucent "philosophy" icon in the bottom-right corner. Hover over it to see the word. Click it to open a scrollable reading panel on the same page. Ollie's ghost stays on the sidebar while the panel is open. The panel loads `philosophy.html`. Replace that file to change the reading.
