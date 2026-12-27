@@ -1,8 +1,31 @@
 # ollie-encounter
-shopkeeper at soft circuit. shop for translucent electronics and fun jewelry
-expression studies:
-at work
-discovery
-concentration
-amusement
-recognition
+
+Shopkeeper at Soft Circuit. A shop for translucent electronics and fun jewelry.
+
+**Live page:** [Soft Circuit ✧ Ollie](https://fiji-flower.github.io/ollie-encounter/) — use the buttons or the ← → keys to step through the scene.
+
+## Ollie: First Meeting
+
+The interactive scene on the page:
+
+- **Fiji:** Oh my god, wait. You have the pink ones.
+- **Ollie:** The screws?
+- **Fiji:** Yeah! Why does nobody make cute screws anymore?
+- **Ollie:** Exactly! Hold on. I have something you’re going to like.
+- **At the counter:** Ollie clears a space beside her. Fiji reaches for the tiny rose-colored screws before the lid is all the way open.
+- **Ollie:** I thought you might pick those.
+- **Fiji:** Really?
+- **Ollie:** Yeah. Huh.
+- **Fiji:** Wait, what?
+- **Ollie:** I don’t know. I just felt like I already knew that.
+- **Fiji:** Maybe I just look like someone who likes pink screws.
+- **Ollie:** You absolutely do.
+- **Next visit:** There’s a little compartment of pink screws waiting on the counter. This time Ollie knows exactly how she knew.
+
+## Expression studies
+
+- At work
+- Discovery
+- Concentration
+- Amusement
+- Recognition
