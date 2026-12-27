@@ -1,51 +1,147 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>philosophy ✧ Soft Circuit</title><style>
-html{color-scheme:dark;scrollbar-color:#94f5db #ffffff14;scrollbar-width:thin;background:transparent}
-body{margin:0;padding:28px clamp(22px,6vw,54px) 58px;background:transparent;color:#eef0ff;font:400 17px/1.82 "Avenir Next","Trebuchet MS",Verdana,system-ui,sans-serif;letter-spacing:.01em}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Architecture of Possibility ✧ Soft Circuit</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:dark;scrollbar-color:#9de4cd #ffffff14;scrollbar-width:thin;background:transparent}
+body{margin:0;background:transparent;color:#e7f2ef;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1000px;margin:0 auto;padding:clamp(14px,3.4vw,34px)}
+.archive-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:0 3px 12px;border-bottom:1px solid #60969b55;color:#b3dbd2;font:11px/1.4 monospace;letter-spacing:.14em}
+.archive-bar span:last-child{color:#ddc0e5}
+.vault-ref{color:#b2efdb;text-decoration:underline dotted;text-underline-offset:3px}
+.callout-title{display:flex;align-items:center;gap:.6em}
+.callout-icon{display:flex;flex:0 0 auto}
+.callout-icon svg{display:block}
+.callout-content h1,.callout-content h2{scroll-margin-top:16px}
+.callout-content ul{padding-left:1.2rem}
+.callout-content li{margin:.35em 0}
+a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 ::-webkit-scrollbar{width:12px}
 ::-webkit-scrollbar-track{background:#ffffff0d;border-radius:99px;margin:12px 4px 12px 0}
-::-webkit-scrollbar-thumb{min-height:52px;border:3px solid transparent;border-radius:99px;background:linear-gradient(180deg,#afffe8,#a686cd 55%,#ffb8df);background-clip:padding-box;box-shadow:inset 0 0 0 1px #ffffff66}
+::-webkit-scrollbar-thumb{min-height:52px;border:3px solid transparent;border-radius:99px;background:linear-gradient(180deg,#9de4cd,#b9a6ef 55%,#f3acd9);background-clip:padding-box;box-shadow:inset 0 0 0 1px #ffffff59}
 ::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#e6fff7,#ffd0e9);background-clip:padding-box}
-.kicker{font:600 .68rem/1.6 monospace;letter-spacing:.24em;text-transform:uppercase;color:#94f5dbcc}
-h1{margin:.16em 0 .3em;font:300 clamp(34px,6vw,54px)/1.08 "Trebuchet MS","Avenir Next",Verdana,sans-serif;letter-spacing:.06em;text-transform:lowercase;background:linear-gradient(100deg,#ffffffcc,#afffe8,#e2ccff,#ffb8df,#ffecc4);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 14px #ffb8df59) drop-shadow(0 0 26px #94f5db40)}
-.lede{max-width:56ch;margin:0 0 30px;color:#d9d6f2;font-size:1.04em}
-h2{margin:44px 0 16px;font:300 clamp(22px,3vw,28px)/1.2 "Trebuchet MS","Avenir Next",Verdana,sans-serif;letter-spacing:.14em;text-transform:lowercase;color:#ffdbec;text-shadow:0 0 16px #ffb8df59}
-h2:before{content:"✦ ";color:#94f5db;font-size:.72em;vertical-align:.12em}
-.scene{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.scene li{position:relative;display:grid;gap:3px;padding:13px 18px 14px;border-radius:22px 6px;background:linear-gradient(120deg,#ffffff10,#ffffff05);border:1px solid #ffffff1c;box-shadow:inset 0 1px 0 #ffffff1f,0 8px 22px #070a162e}
-.who{font:600 .68rem/1.6 monospace;letter-spacing:.22em;text-transform:uppercase;color:#94f5db}
-.line{margin:0;color:#f1eeff}
-.scene li.direction{background:linear-gradient(120deg,#ffd0ea12,#a686cd0d);border-style:dashed;border-color:#ffb8df40}
-.scene li.direction .who{color:#ffc2e2}
-.scene li.direction .line{color:#e4d9fb;font-style:italic}
-.studies{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.studies li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:11px 18px 12px;border-radius:18px 5px;background:linear-gradient(120deg,#ffffff0d,#afffe80a);border:1px solid #ffffff17}
-.studies b{font:600 .82rem/1.6 monospace;letter-spacing:.16em;text-transform:uppercase;color:#ffe49e}
-.studies span{color:#d5d0ef;font-size:.94em}
-</style>
-<div class="kicker">Soft Circuit · Ollie</div>
-<h1>ollie: first meeting</h1>
-<p class="lede">Shopkeeper at Soft Circuit. A shop for translucent electronics and fun jewelry.</p>
-<ol class="scene">
-<li><span class="who">Fiji</span><p class="line">Oh my god, wait. You have the pink ones.</p></li>
-<li><span class="who">Ollie</span><p class="line">The screws?</p></li>
-<li><span class="who">Fiji</span><p class="line">Yeah! Why does nobody make cute screws anymore?</p></li>
-<li><span class="who">Ollie</span><p class="line">Exactly! Hold on. I have something you’re going to like.</p></li>
-<li class="direction"><span class="who">At the counter</span><p class="line">Ollie clears a space beside her. Fiji reaches for the tiny rose-colored screws before the lid is all the way open.</p></li>
-<li><span class="who">Ollie</span><p class="line">I thought you might pick those.</p></li>
-<li><span class="who">Fiji</span><p class="line">Really?</p></li>
-<li><span class="who">Ollie</span><p class="line">Yeah. Huh.</p></li>
-<li><span class="who">Fiji</span><p class="line">Wait, what?</p></li>
-<li><span class="who">Ollie</span><p class="line">I don’t know. I just felt like I already knew that.</p></li>
-<li><span class="who">Fiji</span><p class="line">Maybe I just look like someone who likes pink screws.</p></li>
-<li><span class="who">Ollie</span><p class="line">You absolutely do.</p></li>
-<li class="direction"><span class="who">Next visit</span><p class="line">There’s a little compartment of pink screws waiting on the counter. This time Ollie knows exactly how she knew.</p></li>
-</ol>
-<h2>expression studies</h2>
-<ul class="studies">
-<li><b>At work</b><span>The idle float.</span></li>
-<li><b>Discovery</b><span>A lift and a small turn.</span></li>
-<li><b>Concentration</b><span>A lean toward the counter.</span></li>
-<li><b>Amusement</b><span>A laugh that rocks from side to side.</span></li>
-<li><b>Recognition</b><span>Ollie holds still. Watch the echo move away and return over eight seconds.</span></li>
+/* Soft Circuit — scoped to this note; no global overrides */
+.soft-circuit-philosophy {--sc-ink:#e9f4f0;--sc-mint:#9de4cd;--sc-pink:#f3acd9;--sc-gold:#ffe6a0;--sc-blue:#9acff5;--sc-lilac:#b9a6ef;}
+.soft-circuit-philosophy .callout[data-callout^="sc-"] {position:relative;isolation:isolate;overflow:hidden;margin:2rem 0;padding:clamp(12px,3vw,28px);border:1px solid #83bcb9;border-radius:4px 24px 4px 24px;background:linear-gradient(135deg,#26394b,#15272e 55%,#302b46);color:var(--sc-ink);box-shadow:inset 0 0 0 4px #a9d8e51a,inset 0 0 0 7px #0e202a80,0 8px 24px #0003;--callout-color:157,228,205;}
+.soft-circuit-philosophy .callout[data-callout^="sc-"]::before {content:"";position:absolute;inset:8px;z-index:-1;pointer-events:none;background:radial-gradient(circle at 5px 5px,#e7e4cb 0 2px,#526d79 3px 5px,transparent 6px) top left/100% 100% no-repeat,radial-gradient(circle at calc(100% - 5px) calc(100% - 5px),#e7e4cb 0 2px,#526d79 3px 5px,transparent 6px);}
+.soft-circuit-philosophy .callout-title {font-family:monospace;letter-spacing:.16em;font-size:.8em;color:var(--sc-mint);}
+.soft-circuit-philosophy .callout[data-callout^="sc-"] :is(h1,h2) {color:#f5d5ed !important;-webkit-text-fill-color:#f5d5ed !important;background:none !important;line-height:1.25;letter-spacing:.025em;margin:1em 0 .6em;}
+.soft-circuit-philosophy .callout-content p {line-height:1.8;color:var(--sc-ink);}
+.soft-circuit-philosophy .callout-content strong {color:var(--sc-gold);}
+.soft-circuit-philosophy .callout-content a {color:var(--sc-blue);}
+.soft-circuit-philosophy .sc-kicker {font: .72em monospace;letter-spacing:.16em;color:var(--sc-mint);}
+.soft-circuit-philosophy :is(.sc-specimen,.sc-hero) {position:relative;isolation:isolate;overflow:hidden;height:150px;margin:1.4rem 0;border:1px solid #a9d8e580;border-radius:12px 26px 12px 26px;background:repeating-linear-gradient(90deg,transparent 0 23px,#9de4cd12 24px 25px),repeating-linear-gradient(0deg,transparent 0 23px,#9de4cd12 24px 25px),linear-gradient(120deg,#193b43,#252a40);box-shadow:inset 0 0 20px #9de4cd22;}
+.soft-circuit-philosophy :is(.sc-specimen,.sc-hero) b {position:absolute;bottom:9px;right:12px;font:10px monospace;letter-spacing:.15em;color:#e9f4f0;}
+.soft-circuit-philosophy .sc-specimen i {position:absolute;display:block;left:calc(8% + var(--n)*11%);top:35%;width:9%;height:30%;border:1px solid #9de4cd;border-radius:4px;background:#9de4cd22;animation-delay:calc(var(--n)*.22s);}
+.soft-circuit-philosophy .sc-hero span {position:absolute;inset:18% 12%;border:1px solid #f3acd9;border-radius:10px 24px;transform:rotate(-5deg);animation:sc-cover 6s ease-in-out infinite alternate;}
+.soft-circuit-philosophy .sc-hero span:nth-child(2n){inset:25% 20%;border-color:#9de4cd;transform:rotate(5deg);animation-delay:-2s;}
+@keyframes sc-cover {to{transform:rotate(0) scale(.86);box-shadow:0 0 20px #b9a6ef66;}}
+
+.soft-circuit-philosophy .sc-specimen.sc-shell i {background:linear-gradient(135deg,#f3acd966,#9acff522);width:65%;left:17%;top:18%;height:58%;transform:translateY(calc(var(--n)*2px)); animation:sc-shell 3s ease-in-out infinite alternate;animation-delay:calc(var(--n)*.19s);}
+@keyframes sc-shell {to{opacity:.25;transform:translateY(calc(var(--n)*-4px)) scale(.94);}}
+
+.soft-circuit-philosophy .sc-specimen.sc-trace i {height:3px;top:calc(18% + var(--n)*8%);width:45%;left:calc(5% + var(--n)*6%);background:#9de4cd;transform-origin:left; animation:sc-trace 3s ease-in-out infinite alternate;animation-delay:calc(var(--n)*.19s);}
+@keyframes sc-trace {to{transform:scaleX(.15);opacity:.3;}}
+
+.soft-circuit-philosophy .sc-specimen.sc-relay i {border-radius:50%;height:24px;width:24px;top:calc(22% + mod(var(--n),2)*40%);background:#ffe6a0; animation:sc-relay 3s ease-in-out infinite alternate;animation-delay:calc(var(--n)*.19s);}
+@keyframes sc-relay {to{box-shadow:0 0 24px 8px #ffe6a088;opacity:.4;}}
+
+.soft-circuit-philosophy .sc-specimen.sc-bridge i {height:5px;top:48%;width:10%;background:#f3acd9; animation:sc-bridge 3s ease-in-out infinite alternate;animation-delay:calc(var(--n)*.19s);}
+@keyframes sc-bridge {to{transform:scaleX(.25);opacity:.3;}}
+
+.soft-circuit-philosophy .sc-specimen.sc-layer i {width:42%;height:48%;left:calc(12% + var(--n)*5%);top:calc(12% + var(--n)*4%);background:#b9a6ef22; animation:sc-layer 3s ease-in-out infinite alternate;animation-delay:calc(var(--n)*.19s);}
+@keyframes sc-layer {to{transform:translate(8px,-8px);border-color:#f3acd9;}}
+
+.soft-circuit-philosophy .sc-specimen.sc-boot i {top:auto;bottom:22%;height:calc(12% + var(--n)*6%);background:#9acff566;transform-origin:bottom; animation:sc-boot 3s ease-in-out infinite alternate;animation-delay:calc(var(--n)*.19s);}
+@keyframes sc-boot {to{transform:scaleY(.12);opacity:.3;}}
+
+.soft-circuit-philosophy .sc-specimen.sc-network i {border-radius:50%;width:18px;height:18px;top:calc(20% + mod(var(--n),3)*22%);box-shadow:0 0 0 8px #9de4cd22; animation:sc-network 3s ease-in-out infinite alternate;animation-delay:calc(var(--n)*.19s);}
+@keyframes sc-network {to{box-shadow:0 0 0 20px #9de4cd11,0 0 18px #9de4cd;}}
+
+.soft-circuit-philosophy .sc-specimen.sc-output i {height:60%;top:18%;background:linear-gradient(#f3acd9,#ffe6a0,#9de4cd,#9acff5);transform-origin:center; animation:sc-output 3s ease-in-out infinite alternate;animation-delay:calc(var(--n)*.19s);}
+@keyframes sc-output {to{transform:scaleY(.25);filter:hue-rotate(70deg);}}
+
+@media(prefers-reduced-motion:reduce){.soft-circuit-philosophy :is(.sc-specimen i,.sc-hero span){animation:none!important;}html{scroll-behavior:auto}}
+@media(max-width:480px){.soft-circuit-philosophy .callout[data-callout^="sc-"]{padding:12px;}.soft-circuit-philosophy .sc-specimen{height:110px;}}
+</style></head><body><main class="soft-circuit-philosophy"><header class="archive-bar"><span>NACRE ARCHIVE / ANGEL CITY</span><span>OBSIDIAN EDITION · AC-PH02</span></header>
+<div class="callout" data-callout="sc-cover"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">AC–PH02 / SOFT CIRCUIT</div></div><div class="callout-content">
+<div class="sc-kicker">ANGEL CITY · NACRE PROMENADE · CIVIC PHILOSOPHY</div>
+<h1>The Architecture of Possibility</h1>
+<div class="sc-hero" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><b>SC / 02</b></div>
+<p><em>A philosophy of translucent electronics, shared mastery and the freedom to become capable.</em></p>
+<p>Between Coonglove &amp; Glass and Freeride Pier stands a shop whose colored shells reveal the machinery within. Soft Circuit asks what a civilization might become when understanding is offered as an invitation rather than guarded as a privilege.</p>
+</div></div>
+<div class="callout" data-callout="sc-index"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">Internal architecture / chapter index</div></div><div class="callout-content">
+<ul>
+<li><a class="internal-link" href="#the-invitation-of-transparency">01 · The Invitation of Transparency</a></li>
+<li><a class="internal-link" href="#the-sovereignty-of-understanding">02 · The Sovereignty of Understanding</a></li>
+<li><a class="internal-link" href="#the-generosity-of-mastery">03 · The Generosity of Mastery</a></li>
+<li><a class="internal-link" href="#repair-as-an-act-of-recognition">04 · Repair as an Act of Recognition</a></li>
+<li><a class="internal-link" href="#the-beauty-of-the-unconcealed">05 · The Beauty of the Unconcealed</a></li>
+<li><a class="internal-link" href="#the-beginners-right-to-complexity">06 · The Beginner’s Right to Complexity</a></li>
+<li><a class="internal-link" href="#the-ecology-of-opportunity">07 · The Ecology of Opportunity</a></li>
+<li><a class="internal-link" href="#the-things-we-become-capable-of">08 · The Things We Become Capable Of</a></li>
 </ul>
-</html>
+</div></div>
+<div class="callout" data-callout="sc-shell"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">SHELL / 01</div></div><div class="callout-content">
+<h2 id="the-invitation-of-transparency">The Invitation of Transparency</h2>
+<div class="sc-specimen sc-shell" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><b>SHELL / 01</b></div>
+<p>A transparent shell does not make a machine simple. It makes its complexity approachable. Beneath the colored polymer, the traces, screws and imperfect solder joints reveal that the object was assembled through decisions. What once appeared inevitable becomes something that could have been made differently.</p>
+<p>At Soft Circuit, a customer can look through a radio before learning how to operate it. The owner does not demand that they understand every component. Curiosity is sufficient admission. Transparency is an invitation, not an obligation to disclose everything; people deserve privacy even in a civilization that values intelligibility.</p>
+<p><strong>A mystery can remain beautiful after it becomes understandable.</strong></p>
+</div></div>
+<div class="callout" data-callout="sc-trace"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">TRACE / 02</div></div><div class="callout-content">
+<h2 id="the-sovereignty-of-understanding">The Sovereignty of Understanding</h2>
+<div class="sc-specimen sc-trace" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><b>TRACE / 02</b></div>
+<p>Possession and agency are not identical. A person may own a device yet depend entirely on someone else to determine what it can do. Understanding expands the space between the intended use and the imaginable use. A tool becomes an instrument of authorship when its owner can make informed choices about it.</p>
+<p>Fiji might enter seeking a replacement receiver and leave knowing how to distinguish interference from a damaged connection. This echoes the Signal Seeker encounter: a failed tuning attempt is information, not a verdict on the person attempting it. Documentation, replaceable parts and clear controls make that lesson material.</p>
+<p><strong>The right to use a thing should include the opportunity to understand it.</strong></p>
+</div></div>
+<div class="callout" data-callout="sc-relay"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">RELAY / 03</div></div><div class="callout-content">
+<h2 id="the-generosity-of-mastery">The Generosity of Mastery</h2>
+<div class="sc-specimen sc-relay" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><b>RELAY / 03</b></div>
+<p>Mastery can become a wall or a bridge. An expert who makes knowledge deliberately inaccessible may preserve status, but reduces the number of people capable of contributing. Teaching does not diminish the original skill. It allows that skill to encounter experiences its first practitioner could never have supplied.</p>
+<p>Soft Circuit keeps a public workbench and annotated diagrams beside its products. A technician may demonstrate a repair while another customer contributes a better method. The shop charges fairly for skilled labor; generosity need not mean unpaid labor. Its culture distinguishes compensation from gatekeeping.</p>
+<p><strong>Let mastery create entrances rather than gates.</strong></p>
+</div></div>
+<div class="callout" data-callout="sc-bridge"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">BRIDGE / 04</div></div><div class="callout-content">
+<h2 id="repair-as-an-act-of-recognition">Repair as an Act of Recognition</h2>
+<div class="sc-specimen sc-bridge" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><b>BRIDGE / 04</b></div>
+<p>Repair begins with attention to what is actually present. Before replacing a damaged object, one must distinguish its failure from its identity. A scratched casing, a replaced switch and a failing capacitor are different kinds of evidence. Restoration need not erase every trace of a life.</p>
+<p>A repaired cassette player may retain its faded sticker and receive a new power connector. Its service record belongs to Recorded Truth; the reason its owner refuses to replace it may belong to Retained Truth. Neither is a complete account. Safety and feasibility still matter: some objects must retire, and that is not a moral failure.</p>
+<p><strong>Care begins by noticing what should remain.</strong></p>
+</div></div>
+<div class="callout" data-callout="sc-layer"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">LAYER / 05</div></div><div class="callout-content">
+<h2 id="the-beauty-of-the-unconcealed">The Beauty of the Unconcealed</h2>
+<div class="sc-specimen sc-layer" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><b>LAYER / 05</b></div>
+<p>The visible circuit board is a composition of necessities: pathways bend, components cluster, and empty spaces protect connections. Its beauty is not merely decoration applied to a useful object. It emerges from the relationship between material, function and constraint.</p>
+<p>Soft Circuit celebrates the Coastal Pop vocabulary of guava polymer, seafoam boards and custard indicators. Yet a transparent shell alone does not guarantee an understandable device. The shop pairs visible construction with accessible explanations. This is the distinction between transparency as spectacle and transparency as composition.</p>
+<p><strong>Beauty can reveal the work that made it possible.</strong></p>
+</div></div>
+<div class="callout" data-callout="sc-boot"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">BOOT / 06</div></div><div class="callout-content">
+<h2 id="the-beginners-right-to-complexity">The Beginner’s Right to Complexity</h2>
+<div class="sc-specimen sc-boot" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><b>BOOT / 06</b></div>
+<p>Difficulty is not a private territory reserved for those who already understand it. A beginner deserves access to sophisticated tools without being forced to master every concept at once. Good design provides footholds, reversible actions and explanations at the moment they become useful.</p>
+<p>This principle echoes the creator’s work on Ghost Claw and Glass After Hours: curiosity led from an attractive cabinet to pendulum physics, and from a musical phrase to individual instrument timing. Undo, safe experimentation and progressive disclosure protect that curiosity. The shop offers practice boards before customers attempt consequential repairs.</p>
+<p><strong>Make the first step small without making the destination small.</strong></p>
+</div></div>
+<div class="callout" data-callout="sc-network"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">NETWORK / 07</div></div><div class="callout-content">
+<h2 id="the-ecology-of-opportunity">The Ecology of Opportunity</h2>
+<div class="sc-specimen sc-network" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><b>NETWORK / 07</b></div>
+<p>Opportunity is rarely a single object. It is a relationship among affordable tools, time, knowledge, accessible spaces and people willing to exchange what they know. A city can possess extraordinary technology while leaving most inhabitants unable to participate in its creation.</p>
+<p>Soft Circuit lends basic tools at its bench, sells refurbished devices and refers customers to Common Frequency and Unfinished Things. A musician can repair a recorder, publish a recording and commission artwork from a neighbor. Each transaction becomes a potential connection rather than an isolated purchase. Not every connection needs to become a sale.</p>
+<p><strong>A thriving circuit is measured by what can travel through it.</strong></p>
+</div></div>
+<div class="callout" data-callout="sc-output"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">OUTPUT / 08</div></div><div class="callout-content">
+<h2 id="the-things-we-become-capable-of">The Things We Become Capable Of</h2>
+<div class="sc-specimen sc-output" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><b>OUTPUT / 08</b></div>
+<p>The purpose of understanding is not to accumulate an infinite inventory of possible actions. It is to enlarge the range of meaningful actions we can actually take. Exploration deserves room, but a tool that is endlessly refined and never used cannot fulfill every promise made on its behalf.</p>
+<p>For Fiji, a repaired receiver becomes a means of listening to a world she could not previously hear. For the creator, a textile laboratory can become a finished texture collection, a musical experiment a released track, and a playable arcade a public experience. Completion is not the end of curiosity; it is how curiosity enters someone else’s life.</p>
+<p><strong>Let what we learn become what we make possible for others.</strong></p>
+</div></div>
+<div class="callout" data-callout="sc-cover"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">Workbench inscription / civic application</div></div><div class="callout-content">
+<p>Let understanding become an invitation rather than a prerequisite. Let mastery create entrances rather than gates. Let the things we learn become the things we make possible for others.</p>
+<p><strong>A circuit fulfills its potential not by containing electricity, but by allowing it to travel.</strong></p>
+<p>In-world implementation: visible repair diagrams, a public practice bench, inspectable components, refurbished inventory and optional learning encounters. Begin with one inspectable radio and one repair interaction; expand only after the street is playable.</p>
+</div></div>
+<div class="callout" data-callout="sc-index"><div class="callout-title"><div class="callout-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 1v6m6-6v6M9 17v6m6-6v6M1 9h6m-6 6h6m10-6h6m-6 6h6"/><rect x="10" y="10" width="4" height="4" rx=".5"/></svg></div><div class="callout-title-inner">Archive connections / proposed references</div></div><div class="callout-content">
+<p><span class="vault-ref">The Generosity of Mastery</span> · <span class="vault-ref">The Art of Listening</span> · <span class="vault-ref">Recorded Truth</span> · <span class="vault-ref">Retained Truth</span> · <span class="vault-ref">The Architecture of Belonging</span> · <span class="vault-ref">Coonglove &amp; Glass</span> · <span class="vault-ref">Freeride Pier</span></p>
+<p>Editorial status: proposed canon. Link titles are provisional; reconcile with the existing vault. Philosophical interpretations are based on our established project themes, not a verified verbatim transcription of the original Codex.</p>
+</div></div>
+</main></body></html>
