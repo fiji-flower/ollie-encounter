@@ -32,4 +32,6 @@ The interactive scene on the page:
 
 ## Philosophy reader
 
-The page has a translucent "philosophy" icon in the bottom-right corner. Hover over it to see the word. Click it to open a scrollable reading panel on the same page. Ollie's ghost stays on the sidebar while the panel is open. The panel loads `philosophy.html`, which shows *The Architecture of Possibility* (AC-PH02) with its animated specimens. Replace that file to change the reading.
+The page uses a green translucent CRT palette: deep greens, neon green accents, circuit traces and right-angle corners. The translucent "philosophy" icon sits in the bottom-right corner. Hover over it to see the word. Click it to open a scrollable reading panel on the same page. Ollie's ghost stays on the sidebar while the panel is open. The panel loads `philosophy.html`, which shows *The Architecture of Possibility* (AC-PH02) with its animated specimens.
+
+The top of the Part I article has a second icon, "part II: Long version". It opens the longer edition of the essay in the same panel. The long edition is a separate page and is only linked from Part I.
