@@ -42,14 +42,21 @@ On the scene page (`index.html`), the green background drifts slowly through fou
 
 ### Sticky headers
 
-Both reader pages have a sticky header. The header stays at the top of the panel when you scroll.
+All three reader pages have a sticky header. The header stays at the top of the panel when you scroll.
 
 - **Part I (`philosophy.html`):** The header holds the *part II: Long version* gem button. The button stays visible while you read.
 - **Part II (`philosophy-long.html`):** The header holds the *← part I* back link. The link stays visible while you read.
+- **Profile (`profile.html`):** The header shows the archive name and *PROFILE · OLLIE · SC–003*.
 
 ### Part II: Long version
 
 `philosophy-long.html` is the long edition of *The Architecture of Possibility* (AC-PH02). It uses the same green CRT look as Part I. The essay plates use soft circuit art and animations, retinted to the green CRT palette. The *← part I* link opens Part I again in the same panel.
+
+## Profile reader
+
+The translucent "profile" icon sits in the bottom-left corner. Hover over it to see the word. Click it to open Ollie's profile in a second scrollable panel on the left side of the page. Ollie's ghost sits on the right edge of this panel, a mirror of the side it takes in the philosophy panel. The panel loads `profile.html`, which shows the character profile in the same green CRT style: the cover, the creator archive, the spectral taxonomy, the six GPS notes, four expression studies with animated Ollie stages, the bench inventory, possible scenes, the shop blockout and the archive connections.
+
+The profile panel and the philosophy panel sit on different sides of the screen. You can keep both open at the same time. On screens 700 pixels wide or more, the two panels share the width side by side. Each panel has its own close button, and the Escape key closes both.
 
 ## Files
 
@@ -57,3 +64,4 @@ Both reader pages have a sticky header. The header stays at the top of the panel
 - `Ollie-First-Meeting.html`: An identical copy of `index.html`.
 - `philosophy.html`: The Part I reader page.
 - `philosophy-long.html`: The Part II long version reader page.
+- `profile.html`: The Ollie profile reader page.
